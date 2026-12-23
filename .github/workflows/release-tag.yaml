@@ -33,7 +33,7 @@ jobs:
   # exactly the version both charts, the upstream dependency, the CompositionDefinitions and the vendored CRDs carry.
   # Pinned like the publisher, to the same release (rule 9).
   preflight:
-    uses: krateo-blueprints/charts/.github/workflows/release-preflight.yaml@70095ab05f1c5dc6c8dd39d0b1fdbbc7382a841c # 1.4.3
+    uses: krateo-blueprints/charts/.github/workflows/release-preflight.yaml@b93c2a34f240cbc85e9e3f22e7c8df7d89eba74c # 1.15.2
     with:
       version: ${{ github.ref_name }}
 
