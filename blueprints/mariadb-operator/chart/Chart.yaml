@@ -7,7 +7,7 @@ description: The mariadb-operator in high availability (3 replicas, required ant
 version: "26.10.2"
 appVersion: "26.10.2"
 kubeVersion: ">=1.26.0-0"
-icon: https://mariadb-operator.github.io/mariadb-operator/assets/mariadb_profile.svg
+icon: https://raw.githubusercontent.com/krateo-blueprints/mariadb-operator-blueprint/058c4cf85951e4d0bad18ea8b8ded450b6ff56b2/docs/icons/mariadb-operator.svg
 home: https://github.com/krateo-blueprints/mariadb-operator-blueprint
 sources:
   - https://github.com/krateo-blueprints/mariadb-operator-blueprint
